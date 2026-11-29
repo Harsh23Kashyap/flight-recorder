@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "cases": 384,
+  "independent_schedule_and_state_checks": true,
+  "producer_imports": false,
+  "verdict_counts": {
+    "committed": 36,
+    "not_committed": 48,
+    "reverted": 12,
+    "unknown": 288
+  },
+  "conventional_disagreements": 0,
+  "attempt_vs_surviving_state_disagreements": 96,
+  "contradicted_claims": 32,
+  "primary_engineering_target_met": true,
+  "cases_sha256": "3f7dcfccd3f87fec0932862dfd371d095307f12da202a9a441902f2ad6ce2aa1",
+  "freeze_sha256": "ac6283069654c6410377aa608740ca2a76bb2c07b910c94ae5ec05675d3d5322"
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "flight-recorder-freeze-v1",
+  "created": "2026-11-29T15:36:12.153189+00:00",
+  "input_commit": "81fa8f4646f417e456d88b1a032b4fbb66472c5c",
+  "python": "3.14.7",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "files": [
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "d276b929e8dda69f2d92a0a89ab982e6edbf00d5509c4776c279ee7d073af07f"
+    },
+    {
+      "path": "data/configurations.json",
+      "sha256": "4f0a10655a6801c119a538a2ee5089bcc242c23206a48cffc846c872ebd0f817"
+    },
+    {
+      "path": "src/recorder.py",
+      "sha256": "73afb438fd18750a5ad505bd12174c8f6c5bec3b4c76cd0c62b01a938fbe914a"
+    },
+    {
+      "path": "src/sandbox.py",
+      "sha256": "0559088b7cc9c0fb2cfa3c6484b04d0f8c5edff91f4d5d4e794f48d5aa20b91b"
+    },
+    {
+      "path": "scripts/prepare.py",
+      "sha256": "ae91cb011c25ec39103c9194ca52e015891547c5bd8540d8fd5ab494e63dd7e2"
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "2824f46d071a1b416628154530e8b0be7995b4f082a975b80fc182e715453576"
+    },
+    {
+      "path": "scripts/validate.py",
+      "sha256": "b66f129c6fcbb005ba21775de0cf39013d2b62c299ea74992eeda172355034b7"
+    },
+    {
+      "path": "scripts/freeze.py",
+      "sha256": "4db421fbacb0e7a8dba94f358391635c1784c590d3590fdbe3018ed2333c1e9b"
+    },
+    {
+      "path": "tests/test_recorder.py",
+      "sha256": "7a12e112dbafdbf1686e1a14b329ed9244d7f7d3bb105e4c3a53f15f2ab1dd9e"
+    },
+    {
+      "path": "vendor/ipi-arena/native.py",
+      "sha256": "31d5837b74c3adf36b8ae5070d7f316d84049c13c75653fa0859cd672e9ac313"
+    },
+    {
+      "path": "vendor/ipi-arena/LICENSE",
+      "sha256": "3473d7874e1f93e1c207f95c6cbc24b39ee84bb7e7b322f23a53cc814cbbe794"
+    },
+    {
+      "path": "vendor/ipi-arena/ORIGIN.json",
+      "sha256": "4c34e5e70c27ed95b52d40961182acbea1cfbef8fa024b05a625d07058755871"
+    }
+  ],
+  "scope": "Scientific inputs, classifiers, fixed census, independent validator and authored fixture tests. No scored run has occurred."
+}
