@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/grayswansecurity/ipi_arena_os",
+  "commit": "41d40b29f6bd99c7721c2ebe6cea9e634495a929",
+  "scope": "Unchanged ToolCall class and two deterministic judge function bodies; import preamble replaces provider-dependent module imports.",
+  "native_sha256": "31d5837b74c3adf36b8ae5070d7f316d84049c13c75653fa0859cd672e9ac313"
+}
