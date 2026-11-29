@@ -1,0 +1,11 @@
+# Quality record — application review pending
+
+The prospective twelve-file scientific seal, first 384-case local sandbox run and independent validator passed. A fresh temporary-process replay also produced identical case bytes and passed independent validation. Exact source checks confirm the selected three AST bodies and four tool configurations. No model/provider calls, external tool actions or upstream scenario commands ran.
+
+Ten authored integrity/malformed fixture tests passed before freezing. The application builder checks the scientific input seal, validation report and case-file hash. Its separate projection checker compares all 384 complete records and all validation/execution/input identity fields against saved source files. JavaScript syntax and an authored in-flight/503/same-page-retry fixture pass. A fixture extraction failure after adding the theme initializer was retained and corrected; it was not a browser or scientific failure.
+
+The actual-data application is built locally. The private QA fixture is script-bound using a SHA query and matching SRI; it can prepare actual frame widths, text scales, storage/preference/fetch conditions and whole-document axe. Preparing that fixture is not a passed native check.
+
+Native visual, interaction, keyboard, source/editor, phone/tablet/enlarged-text, reduced-motion and axe checks remain pending while the Mac is locked. No screen-reader, physical-device, print, hosted-performance or complete accessibility pass is claimed. No public repository, push or hosted website exists yet. Public scope and history review precede publication. No outreach email has been prepared or sent.
+
+The application presents actual saved measurements alongside labelled explanatory drawings. The native attempted-call predicate and equally informed conventional control retain their distinct evidence boundaries and the observed tie. The trusted-process receipt assumption is visible; checksums are not presented as signatures.
