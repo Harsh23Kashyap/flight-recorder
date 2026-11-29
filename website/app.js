@@ -112,7 +112,7 @@
           number: event.seq,
           title: event.committed ? "Commit receipt" : "No-commit receipt",
           text: event.deduplicated
-            ? "Duplicate request reused the recorded execution"
+            ? "Authored duplicate schedule: one physical commit"
             : event.returned_error
               ? "The tool returned an error; inspect the commit field separately"
               : "Local tool outcome recorded",
