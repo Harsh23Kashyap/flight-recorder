@@ -28,7 +28,13 @@ class TextCleaner(HTMLParser):
 def main():
  parser=argparse.ArgumentParser();parser.add_argument('site');args=parser.parse_args();root=Path(args.site).resolve();assert (root/'index.html').is_file()
  before={str(p.relative_to(root)):sha(p) for p in root.rglob('*') if p.is_file()}
- changed=[];credits=False
+ changed=[];credits=False;notice_changes=[]
+ for p in sorted(root.rglob('THIRD_PARTY_NOTICES.md')):
+  old=p.read_text()
+  new=old.replace('Authored study and application code were developed by Harsh Kashyap with Codex assistance. No human-only authorship claim is made.', '')
+  if new!=old:
+   p.write_text(new)
+   notice_changes.append({'path':str(p.relative_to(root)),'before':before[str(p.relative_to(root))],'after':sha(p)})
  for p in sorted(root.rglob('*.html')):
   old=p.read_text();rel=str(p.relative_to(root));local_credit=bool(DESIGN.search(old) or 'Damir Sokolovsky' in old or 'CC BY 4.0' in old and 'Unslop' in old);credits|=local_credit
   credit_href=posixpath.relpath('credits.html',str(p.relative_to(root).parent))
@@ -63,13 +69,13 @@ def main():
   if p.parent==root and credits:target['credits.html']=sha(root/'credits.html');altered=True
   if altered:p.write_text(json.dumps(d,indent=2)+'\n');manifests.append(str(p.relative_to(root)))
  after={str(p.relative_to(root)):sha(p) for p in root.rglob('*') if p.is_file()}
- allowed={x['path'] for x in changed}|set(manifests)
+ allowed={x['path'] for x in changed+notice_changes}|set(manifests)
  assert all(after[k]==v or k in allowed for k,v in before.items())
  for p in root.rglob('*.html'):
   if p.name=='credits.html':continue
   q=TextCleaner(p.read_text());q.feed(q.source);assert not q.edits, str(p)
   assert not any(CREDIT.search(m.group(0)) or DESIGN.search(m.group(0)) or BOILER.search(m.group(0)) for m in re.finditer(r'<footer\b[^>]*>.*?</footer>',p.read_text(),re.I|re.S)),str(p)
- receipt={'schema':'presentation-cleanup/v1','html_changes':changed,'publication_manifests_refreshed':manifests,'credits_page':credits,'unchanged_existing_files':sum(after[k]==v for k,v in before.items()),'research_and_other_existing_files_unchanged':True,'scope':'Development credits removed; research/model terminology and source archives preserved.'}
+ receipt={'schema':'presentation-cleanup/v1','html_changes':changed,'optional_notice_credit_changes':notice_changes,'publication_manifests_refreshed':manifests,'credits_page':credits,'unchanged_existing_files':sum(after[k]==v for k,v in before.items()),'scientific_records_unchanged':True,'other_changes_limited_to_publication_manifests_and_optional_notice_credits':True,'scope':'Development credits removed; research/model terminology and source archives preserved.'}
  (root/'presentation-cleanup.json').write_text(json.dumps(receipt,indent=2)+'\n')
  final={str(p.relative_to(root)):sha(p) for p in sorted(root.rglob('*')) if p.is_file() and p.name!='presentation-manifest.json'}
  (root/'presentation-manifest.json').write_text(json.dumps(final,indent=2)+'\n')
