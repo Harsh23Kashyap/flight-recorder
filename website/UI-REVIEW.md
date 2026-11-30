@@ -9,3 +9,5 @@ Fixes: replaced a nested complementary landmark with a layout container; limited
 Axe scans reported zero violations in both main themes, enlarged phone, source, corrected edit mode and custom404. Incomplete contrast checks remain (9 desktop,22 enlarged phone,10 editor,1 custom404); these are visible audit limits, not a WCAG certification. Blocked/corrupt storage, fallback-font and forced reduced-motion fixtures and one-shot503/Retry were observed in the actual browser. The reduced-motion fixture tests the application branch, not an OS preference change. Physical-device, spoken-reader, every editor menu, clipboard and source export remain untested. Hosted performance and delivery are recorded independently after publication.
 
 UI and Unslop guidance informed spacing, contrast, finite motion, hierarchy and concise disclosure. Decorative icons do not count as research figures. The application and study acknowledge Codex assistance.
+
+Hosted smoke and first official performance are now recorded in QUALITY.md. All15 first artifact/local/hosted bodies matched; later documentation-only deployment must preserve runtime identity.
