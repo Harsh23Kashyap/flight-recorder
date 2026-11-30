@@ -557,6 +557,16 @@ body[data-large-type="true"] .result-numbers {
 #ui-edit-bar button {
   min-height: 36px;
 }
+#ui-edit-bar select {
+  color: #29271f !important;
+  background: #fffdf7 !important;
+  border: 1px solid #827b6c !important;
+  min-height: 36px;
+}
+#ui-edit-bar select:focus-visible {
+  outline: 3px solid #a13e19 !important;
+  outline-offset: 2px;
+}
 #ui-editor-modal button {
   min-height: 44px;
 }
