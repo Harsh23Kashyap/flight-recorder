@@ -40,6 +40,7 @@ html {
   scroll-padding-top: 24px;
 }
 body {
+  overflow-wrap: anywhere;
   margin: 0;
   background: var(--bg);
   color: var(--ink);
@@ -587,7 +588,7 @@ body[data-large-type="true"] .result-numbers {
   .desk-grid {
     grid-template-columns: minmax(0, 1fr);
   }
-  .desk-grid aside {
+  .desk-grid .execution-controls {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 24px;
@@ -629,7 +630,7 @@ body[data-large-type="true"] .result-numbers {
     border-left: 0;
     padding-left: 0;
   }
-  .desk-grid aside {
+  .desk-grid .execution-controls {
     display: block;
   }
   .record-panel {

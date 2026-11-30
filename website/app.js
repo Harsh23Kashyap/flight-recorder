@@ -383,7 +383,8 @@
     true,
   );
   document.addEventListener("visibilitychange", () => {
-    if (document.hidden) stop("Playback paused while the page is hidden");
+    if (document.hidden && playing)
+      stop("Playback paused while the page is hidden");
   });
   document.addEventListener("ui-content-restored", () => {
     stop();

@@ -31,7 +31,7 @@
   <body>
     <a class="skip" href="#desk">Skip to execution inspector</a>
     <main id="ui-content">
-      <header class="wrap">
+      <header id="top" class="wrap">
         <a class="wordmark" href="#"
           ><svg viewBox="0 0 32 32" aria-hidden="true">
             <path d="M5 5v22h22V5H5m5 6h12M10 16h8m-8 5h12" /></svg
@@ -183,7 +183,7 @@
             aria-label="Local task"
           ></div>
           <div class="desk-grid">
-            <aside>
+            <div class="execution-controls">
               <fieldset>
                 <legend>Execution schedule</legend>
                 <div id="schedules" class="schedule-options"></div>
@@ -196,7 +196,7 @@
                 <legend>Completion claim</legend>
                 <div id="claims" class="claim-options"></div>
               </fieldset>
-            </aside>
+            </div>
             <article class="record-panel" aria-labelledby="record-title">
               <div class="record-heading">
                 <div>
