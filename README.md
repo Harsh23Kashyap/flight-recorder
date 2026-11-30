@@ -4,7 +4,7 @@ A local execution recorder and interactive inspector for requests, commit receip
 
 The first prospective 384-case run and independent validation passed. Flight Recorder tied a conventional receipt/postcondition checker on every case; no algorithmic advantage is claimed. All 288 deliberately incomplete or contradictory observations remained unknown. [FINDINGS.md](FINDINGS.md) explains the finite census and its limits; [PROTOCOL.md](PROTOCOL.md) preserves the prospective design.
 
-The website is built locally from the saved records. Native visual/interaction/accessibility review, public publication and hosted performance evidence are pending. There is no hosted application claimed at this stage.
+The website is built from the saved records. Native desktop interactions, responsive reflow, failure recovery, reduced-motion behavior and automated accessibility checks are recorded in QUALITY.md. Public delivery and hosted performance are being verified separately.
 
 ## Reproduce without overwriting the first run
 
