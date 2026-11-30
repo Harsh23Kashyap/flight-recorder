@@ -1,0 +1,9 @@
+# Flight Recorder evidence handoff: fast upgrade
+
+The original opening used an explanatory request/receipt/state drawing before the measured result. The new opening leads with the384/384conventional-control tie, a concrete error-after-commit example, Unknown under missing final snapshot and an evidence-handoff action. The paper/carbon/orange identity and Epilogue/Azeret fonts remain. Three ordered disclosures contain the review, finite census and unrun next step. The original full execution desk remains unchanged under original/.
+
+The new task selects a saved case, compares four observation variants of the same schedule/claim, requests missing receipts/snapshot/conflict reconciliation, records hold/escalate/accept and exports an observed-evidence handoff. Requesting evidence does not produce it or change Unknown. Accepting unsupported or unresolved claims gives an explicit warning, preserved in export. Raw separately retained ground truth is excluded from the new panel/export. No new tool/model experiment or diagnostic-utility result is claimed.
+
+All43tracked baseline files and12scientific seals remain unchanged. A temporary sealed public-baseline copy runs only the website builder, not the original study, to retain the exact original app. All384source records match the new data projection;384judgments/9216request-verdict combinations and3invalidinputs pass. The strongest equally informed conventional control ties throughout. The original source already distinguishes attempted calls from execution; no upstream bug or new detection algorithm is invented.
+
+SOURCES.md and CLAIMS.md are absent; FEASIBILITY.md is the source ledger and scope boundary. Native practical checks/publication evidence are recorded in the separate upgrade report. No new whole-document axe, spoken-reader, print, OS motion or exhaustive formatting certification is implied. Unslop guidance by Damir Sokolovsky, CC BY4.0.
