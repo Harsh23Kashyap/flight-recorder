@@ -6,4 +6,4 @@ Epilogue and Azeret Mono are self-hosted under the SIL Open Font License. Comple
 
 Design review uses the owner's UI skill and Unslop by Damir Sokolovsky, https://heydamir.design/unslop, pinned reference 620163eedb3529d9cd23a3994ed8d287d06f760d, licensed CC BY4.0. This acknowledgement covers design guidance; no third-party research endorsement is implied.
 
-Authored study and application code were developed by Harsh Kashyap with Codex assistance. No human-only authorship claim is made.
+Authored study and application code were developed by Harsh Kashyap. No human-only authorship claim is made.

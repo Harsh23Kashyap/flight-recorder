@@ -30,4 +30,4 @@ The eight execution schedules, four observation states and three structured clai
 
 The trusted recorder runs within one process. Hashes are checksums, not receipt signatures. Cross-process authenticity, real distributed tools, actual LLM concealment, agent attack success rates and a diagnostic user study are unrun follow-ups. The paper and selected source reading coverage are separate from execution coverage.
 
-Authored by Harsh Kashyap with Codex assistance. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the MIT source and OFL font notices.
+Authored by Harsh Kashyap. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the MIT source and OFL font notices.
