@@ -10,6 +10,9 @@ The website is built from the saved records. Native desktop interactions, respon
 
 Python 3.11 or later and Node.js are sufficient. The scientific implementation uses only Python's standard library. Run the authored integrity fixtures and source-to-application comparison:
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python -m unittest discover -s tests -v
 python website/build.py
